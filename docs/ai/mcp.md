@@ -14,6 +14,7 @@ You need a Presay account first. The assistant asks you to sign in with it and a
 | --- | --- |
 | **Claude** (web, desktop) | Settings, Connectors, Add custom connector, paste the URL |
 | **Claude Code** | `claude mcp add --transport http presay https://mcp.presay.hyver.app/mcp`, then `/mcp` to sign in |
+| **ChatGPT** | Open [Plugins](https://chatgpt.com/plugins), choose **Add**, **Add custom MCP server**. Name it Presay, paste the URL, keep **OAuth**, tick the notice, choose **Create as a plugin**, then **Connect Presay** and sign in. Leave the advanced OAuth settings as ChatGPT fills them in. In Business, Enterprise and Edu workspaces an admin may have to allow custom MCP servers first |
 | **VS Code** (Copilot agent mode) | `code --add-mcp '{"name":"presay","type":"http","url":"https://mcp.presay.hyver.app/mcp"}'` |
 | **Cursor** | Add `{"mcpServers": {"presay": {"url": "https://mcp.presay.hyver.app/mcp"}}}` to `~/.cursor/mcp.json`, then choose **Needs login** |
 | **Gemini CLI** | `gemini mcp add --transport http presay https://mcp.presay.hyver.app/mcp`, then `/mcp auth presay` |
