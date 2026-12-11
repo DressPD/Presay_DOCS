@@ -1,0 +1,26 @@
+name: static pages up to date
+
+# The generated HTML, sitemap.xml, robots.txt and llms.txt in docs/ come from the Markdown (tools/prerender.mjs).
+# This fails when someone edits a page or the sidebar without running `npm run build` and committing the result.
+on:
+  pull_request:
+    paths: ['docs/**', 'tools/**', 'package*.json']
+  push:
+    branches: [main]
+    paths: ['docs/**', 'tools/**', 'package*.json']
+
+permissions:
+  contents: read
+
+jobs:
+  prerender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
