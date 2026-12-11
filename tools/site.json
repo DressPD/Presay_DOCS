@@ -1,0 +1,5 @@
+{
+  "name": "Presay Docs",
+  "description": "Presay user guide: test a page, ad, image or message on a panel of synthetic personas and read the report.",
+  "redirects": { "/ai/crm": "/ai/salesforce" }
+}

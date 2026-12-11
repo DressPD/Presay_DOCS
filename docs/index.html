@@ -2,8 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <base href="/">
+  <script>
+    // Old links looked like /#/ai/mcp; pages now live at /ai/mcp.
+    if (location.hash.indexOf('#/') === 0) { history.replaceState(null, '', location.hash.slice(1)); }
+  </script>
+  <!--seo:start-->
   <title>Presay Docs</title>
   <meta name="description" content="Presay user guide: test a page, ad, image or message on a panel of synthetic personas and read the report.">
+  <link rel="canonical" href="https://docs.presay.hyver.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Presay Docs">
+  <meta property="og:title" content="Presay Docs">
+  <meta property="og:description" content="Presay user guide: test a page, ad, image or message on a panel of synthetic personas and read the report.">
+  <meta property="og:url" content="https://docs.presay.hyver.app/">
+  <meta name="twitter:card" content="summary">
+  <!--seo:end-->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#b94618">
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
@@ -176,7 +190,178 @@
   </style>
 </head>
 <body>
-  <div id="app">Loading...</div>
+  <div id="app"><!--prerender:start-->
+<nav aria-label="Documentation"><ul>
+<li><a href="/">Home</a></li>
+<li>Getting Started<ul>
+<li><a href="/getting-started/quick-start">Quick Start</a></li>
+<li><a href="/getting-started/overview">What is Presay?</a></li>
+<li><a href="/getting-started/ways-to-use">Ways to Use Presay</a></li>
+<li><a href="/getting-started/account">Create an Account</a></li>
+<li><a href="/getting-started/first-study">Your First Study</a></li>
+</ul>
+</li>
+<li>Studies<ul>
+<li><a href="/studies/plan">Plan a Good Study</a></li>
+<li><a href="/studies/types">Study Types</a></li>
+<li><a href="/studies/targets">Choosing a Target</a></li>
+<li><a href="/studies/audience">Audience &amp; Sample Size</a></li>
+<li><a href="/studies/running">Running &amp; Managing Studies</a></li>
+</ul>
+</li>
+<li>Reports<ul>
+<li><a href="/reports/reading">Reading a Report</a></li>
+<li><a href="/reports/metrics">Metrics</a></li>
+<li><a href="/reports/segments">Segments &amp; Reactions</a></li>
+<li><a href="/reports/decision">Accept or Revise</a></li>
+<li><a href="/reports/playbook">From Report to Decision</a></li>
+<li><a href="/reports/share-export">Share &amp; Export</a></li>
+</ul>
+</li>
+<li>Drafts<ul>
+<li><a href="/drafts/retest">Improve &amp; Retest</a></li>
+</ul>
+</li>
+<li>Audiences<ul>
+<li><a href="/audiences/library">Audience Library</a></li>
+<li><a href="/audiences/import">Import from a File</a></li>
+</ul>
+</li>
+<li>AI Assistants<ul>
+<li><a href="/ai/mcp">Connect an Assistant (MCP)</a></li>
+<li><a href="/ai/chatgpt">Connect Presay in ChatGPT</a></li>
+<li><a href="/ai/hubspot">Connect Presay in HubSpot</a></li>
+<li><a href="/ai/copilot-studio">Connect Presay in Copilot Studio</a></li>
+<li><a href="/ai/salesforce">Salesforce</a></li>
+<li><a href="/ai/extension">Browser Extension</a></li>
+</ul>
+</li>
+<li>Account<ul>
+<li><a href="/account/limits">Study Allowance</a></li>
+<li><a href="/account/settings">Settings &amp; Privacy</a></li>
+</ul>
+</li>
+<li>Help<ul>
+<li><a href="/troubleshooting">Troubleshooting</a></li>
+<li><a href="/faq">FAQ</a></li>
+<li><a href="/glossary">Glossary</a></li>
+<li><a href="/limits">Limits of Synthetic Research</a></li>
+</ul>
+</li>
+</ul>
+</nav>
+<main><article class="markdown-section" id="main">
+<h1 id="presay-user-guide">Presay User Guide</h1>
+<p>Presay pre-tests a page, ad, image or message on a panel of synthetic (AI-generated) personas that you define. You get a statistical read and a recommendation: accept the content as it is, or revise it, with the passages to change.</p>
+<blockquote>
+<p>Presay is in private preview. The respondents are simulated. Use results as a directional signal for comparing options and deciding what to test next, not as a substitute for research with real people. See <a href="/limits">Limits of Synthetic Research</a>.</p>
+</blockquote>
+<h2 id="choose-your-path">Choose your path</h2>
+<table>
+<thead>
+<tr>
+<th>I want to</th>
+<th>Start here</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><strong>Get a first result fast</strong></td>
+<td><a href="/getting-started/quick-start">Quick Start</a></td>
+<td>5 min</td>
+</tr>
+<tr>
+<td><strong>Understand what Presay does</strong></td>
+<td><a href="/getting-started/overview">What is Presay?</a></td>
+<td>3 min</td>
+</tr>
+<tr>
+<td><strong>Plan a study that answers a real question</strong></td>
+<td><a href="/studies/plan">Plan a Good Study</a></td>
+<td>5 min</td>
+</tr>
+<tr>
+<td><strong>Make sense of a report</strong></td>
+<td><a href="/reports/reading">Reading a Report</a>, then <a href="/reports/playbook">From Report to Decision</a></td>
+<td>10 min</td>
+</tr>
+<tr>
+<td><strong>Fix what the report found</strong></td>
+<td><a href="/drafts/retest">Improve &amp; Retest</a></td>
+<td>5 min</td>
+</tr>
+<tr>
+<td><strong>Run studies by asking an assistant</strong></td>
+<td><a href="/ai/mcp">Connect an Assistant</a></td>
+<td>5 min</td>
+</tr>
+<tr>
+<td><strong>Fix a problem</strong></td>
+<td><a href="/troubleshooting">Troubleshooting</a></td>
+<td></td>
+</tr>
+</tbody></table>
+<h2 id="how-a-study-works">How a study works</h2>
+<ol>
+<li><strong>Describe the audience.</strong> Pick a preset or build a mix of age, gender, geography, income, education and area. Choose 1 to 500 personas.</li>
+<li><strong>Add the target.</strong> A URL, image, pasted text, document, audio or video. Every persona sees exactly the same thing.</li>
+<li><strong>Presay runs the simulation.</strong> Each persona reacts in character and scores <strong>clarity</strong>, <strong>appeal</strong>, <strong>trust</strong> and <strong>relevance</strong> from 1 to 5.</li>
+<li><strong>Read the report.</strong> You get the decision, the scores with 95% bootstrap intervals, a segment breakdown, a narrative that cites its evidence, and every individual reaction. Share it as a read-only link or export it.</li>
+<li><strong>Act on it.</strong> Turn the recommendations into an improved draft and score it against the original.</li>
+</ol>
+<h2 id="key-ideas-in-one-minute">Key ideas in one minute</h2>
+<ul>
+<li>A <strong>persona</strong> is a simulated respondent. A <strong>panel</strong> is the personas generated for one study.</li>
+<li>A <strong>study</strong> is one run of one target (or two, for an A/B test) against one panel. It counts once against your <a href="/account/limits">allowance</a>.</li>
+<li>The <strong>directional signal</strong> (0 to 100) summarises how favourably the panel reacted. Compare it between versions. It is not a forecast.</li>
+<li>Compare options and read the <strong>intervals</strong>, not the single number. See <a href="/reports/metrics">Metrics</a>.</li>
+</ul>
+<p>More terms are in the <a href="/glossary">Glossary</a>.</p>
+<h2 id="where-things-are">Where things are</h2>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What you will find</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="/getting-started/quick-start">Getting Started</a></td>
+<td>Quick Start, what Presay is, ways to use it, creating an account, your first study</td>
+</tr>
+<tr>
+<td><a href="/studies/plan">Studies</a></td>
+<td>Planning, study types, targets, audience and sample size, running and managing studies</td>
+</tr>
+<tr>
+<td><a href="/reports/reading">Reports</a></td>
+<td>Reading the numbers, metrics, segments, deciding, sharing and exporting</td>
+</tr>
+<tr>
+<td><a href="/drafts/retest">Drafts</a></td>
+<td>Turn recommendations into an improved draft and score it against the original</td>
+</tr>
+<tr>
+<td><a href="/audiences/library">Audiences</a></td>
+<td>Reusable audience groups and importing them from a file</td>
+</tr>
+<tr>
+<td><a href="/ai/mcp">AI Assistants</a></td>
+<td>Claude, Cursor, VS Code, HubSpot and the browser extension</td>
+</tr>
+<tr>
+<td><a href="/account/limits">Account</a></td>
+<td>Study allowance, settings, language and privacy</td>
+</tr>
+<tr>
+<td><a href="/troubleshooting">Help</a></td>
+<td>Troubleshooting, FAQ, glossary and the limits of synthetic research</td>
+</tr>
+</tbody></table>
+<h2 id="getting-help">Getting help</h2>
+<p>Start with <a href="/troubleshooting">Troubleshooting</a> and the <a href="/faq">FAQ</a>. Presay is a product of <a href="https://hyver.app/">Hyver</a>. For anything else, contact <a href="mailto:support@hyver.app">support@hyver.app</a>.</p>
+</article></main>
+<!--prerender:end--></div>
 
   <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle dark mode">
     <span class="icon-sun" aria-hidden="true">☀️</span>
@@ -199,6 +384,16 @@
     setTheme(getTheme());
 
     window.$docsify = {
+      routerMode: 'history',
+      plugins: [function (hook) {
+        // Docsify names the tab after the active sidebar link; use "Page | Site" like the static pages do.
+        hook.doneEach(function () {
+          var site = document.querySelector('meta[property="og:site_name"]');
+          var h1 = document.querySelector('.markdown-section h1');
+          var name = site ? site.getAttribute('content') : document.title;
+          document.title = (location.pathname === '/' || !h1) ? name : h1.textContent + ' | ' + name;
+        });
+      }],
       name: '<img src="assets/logo.svg" alt="Presay">Presay',
       repo: '',
       loadSidebar: true,

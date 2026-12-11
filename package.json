@@ -1,0 +1,12 @@
+{
+  "name": "presay-docs",
+  "private": true,
+  "type": "module",
+  "description": "Static pages, sitemap and llms.txt for the Docsify site in docs/",
+  "scripts": {
+    "build": "node tools/prerender.mjs",
+    "check": "node tools/prerender.mjs --check"
+  },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "marked": "4.3.0" }
+}

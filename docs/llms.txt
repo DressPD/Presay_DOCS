@@ -1,0 +1,60 @@
+# Presay Docs
+
+> Presay user guide: test a page, ad, image or message on a panel of synthetic personas and read the report.
+
+- [Home](https://docs.presay.hyver.app/): Presay pre-tests a page, ad, image or message on a panel of synthetic (AI-generated) personas that you define. You get a statistical read and a...
+
+## Getting Started
+
+- [Quick Start](https://docs.presay.hyver.app/getting-started/quick-start): Go from nothing to a first read in about five minutes.
+- [What is Presay?](https://docs.presay.hyver.app/getting-started/overview): Presay is a web product for pre-testing a page, ad, image or message before it goes live. You describe the people you want to hear from and how many of...
+- [Ways to Use Presay](https://docs.presay.hyver.app/getting-started/ways-to-use): Presay has three front doors. All three use the same account, the same simulated panels and the same study allowance, so a study started in one shows...
+- [Create an Account](https://docs.presay.hyver.app/getting-started/account): Presay is in private preview. Create an account or sign in from presay.hyver.app.
+- [Your First Study](https://docs.presay.hyver.app/getting-started/first-study): This walkthrough tests a headline on a general-population panel and shows what to look at in the result. It takes about ten minutes, including reading...
+
+## Studies
+
+- [Plan a Good Study](https://docs.presay.hyver.app/studies/plan): A few minutes of planning decides whether a study gives you something you can act on. Use this page before you press Run study.
+- [Study Types](https://docs.presay.hyver.app/studies/types): Choose the type on the first step of New study. The type decides how many targets you add and how the report compares them.
+- [Choosing a Target](https://docs.presay.hyver.app/studies/targets): The target is what the personas react to. It is rendered once and shown identically to every persona in the study.
+- [Audience & Sample Size](https://docs.presay.hyver.app/studies/audience): Each dimension's weights should add up to 100%. Age, gender and geography are required. If you leave income, education or area unspecified, Presay...
+- [Running & Managing Studies](https://docs.presay.hyver.app/studies/running): Choose Run study on New study. A study of 20 to 30 personas usually takes about a minute. Larger ones show an estimate on the form, such as "About 4...
+
+## Reports
+
+- [Reading a Report](https://docs.presay.hyver.app/reports/reading): A report is laid out from the answer down to the evidence. Read it top to bottom the first time.
+- [Metrics](https://docs.presay.hyver.app/reports/metrics): Each persona answers four questions on a 1 to 5 scale. Higher is always better. Scores are simulated reactions, so read them as directional.
+- [Segments & Reactions](https://docs.presay.hyver.app/reports/segments): The segment table shows every metric by age, gender and area, from the same run.
+- [Accept or Revise](https://docs.presay.hyver.app/reports/decision): The call is a recommendation from the results, not a rule. It does not know your constraints, so use it alongside your own judgement.
+- [From Report to Decision](https://docs.presay.hyver.app/reports/playbook): Reading a Report explains each part of a report. This page is the routine for turning one into a decision. It takes about ten minutes.
+- [Share & Export](https://docs.presay.hyver.app/reports/share-export): Choose Share on a completed study, then Create share link.
+
+## Drafts
+
+- [Improve & Retest](https://docs.presay.hyver.app/drafts/retest): After a Revise call you can turn the recommendations into a draft and test it.
+
+## Audiences
+
+- [Audience Library](https://docs.presay.hyver.app/audiences/library): Filter by Type, Country or Demographic dimension, or search by name. Select an audience to see its Demographic breakdown: age, gender split and top...
+- [Import from a File](https://docs.presay.hyver.app/audiences/import): Create saved presets from spreadsheets instead of entering weights by hand. Each file becomes one preset, named after the file.
+
+## AI Assistants
+
+- [Connect an Assistant (MCP)](https://docs.presay.hyver.app/ai/mcp): Presay is also a remote MCP server. Claude, ChatGPT, Cursor, VS Code and other assistants can run studies, read reports and manage audiences and drafts...
+- [Connect Presay in ChatGPT](https://docs.presay.hyver.app/ai/chatgpt): Use Presay from ChatGPT: ask it to run a study, read a report, or manage your audiences and drafts. You add Presay to ChatGPT once, as a custom MCP...
+- [Connect Presay in HubSpot](https://docs.presay.hyver.app/ai/hubspot): Use Presay from HubSpot's AI agents in Breeze: run studies and read reports by asking the agent. You install Presay's HubSpot app once, finish a short...
+- [Connect Presay in Copilot Studio](https://docs.presay.hyver.app/ai/copilot-studio): Use Presay from a Microsoft Copilot Studio agent, including agents that work with Dynamics 365 (Sales and others): run studies and read reports by...
+- [Salesforce](https://docs.presay.hyver.app/ai/salesforce): If your team uses Salesforce and wants Presay in Agentforce, email support@hyver.app with your Salesforce edition and whether you use Agentforce...
+- [Browser Extension](https://docs.presay.hyver.app/ai/extension): The Presay extension lives in the Chrome side panel so you can test a page you are looking at without copying anything.
+
+## Account
+
+- [Study Allowance](https://docs.presay.hyver.app/account/limits): Presay limits how many studies each account can run, so a single account cannot exhaust shared capacity.
+- [Settings & Privacy](https://docs.presay.hyver.app/account/settings): Open the account menu and choose Settings.
+
+## Help
+
+- [Troubleshooting](https://docs.presay.hyver.app/troubleshooting): Find the symptom, then follow the fix. If it is not here, email support@hyver.app with the exact message and the time.
+- [FAQ](https://docs.presay.hyver.app/faq): Presay pre-tests a page, ad, image or message against a panel of synthetic personas you define, then returns a statistical read and a decision:...
+- [Glossary](https://docs.presay.hyver.app/glossary)
+- [Limits of Synthetic Research](https://docs.presay.hyver.app/limits): Presay is a way to compare options and decide what to test next. It is not a replacement for research with real people. This page lists what the...
