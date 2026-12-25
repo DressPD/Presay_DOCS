@@ -63,3 +63,7 @@ If an automated check sees something that could cause offence or harm, the repor
 ## What a site visit found
 
 For a study that visits several pages, Presay first looks through a handful of pages and then visits the ones that show a price, returns terms and a way to get in touch. The **Method** tab of the report links the page where each was seen. **Not checked** means no page of the relevant kind was read; it does not mean the site lacks it.
+
+## How AI agents see it
+
+The **AI agents** tab shows what an AI assistant or shopping agent could tell someone from your content alone: the offer, price, audience and next step, and the questions it cannot answer. For a web page it also checks whether AI crawlers are allowed, whether the text is readable without JavaScript, whether there is structured data, a title and a description, and, after a site visit, whether price, returns terms and contact were seen. None of this changes a score, and passing every check does not mean an assistant will recommend you. **Not checked** means our server could not tell.
