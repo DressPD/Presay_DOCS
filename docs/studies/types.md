@@ -17,7 +17,7 @@ Concept and messaging tests show one target to every persona. The report leads w
 An A/B study shows both variants to the same panel. The sample size you set is the number of personas **per variant**, and the report says how many personas scored both.
 
 - The report compares each metric as a **paired difference** and marks differences that are significant.
-- Seeing both variants together makes differences look bigger. Use the result to pick a winner, not to read absolute scores.
+- Seeing both variants together makes differences look bigger. Use the result to see which the panel prefers, not to read absolute scores. It does not predict which will sell or be clicked more.
 - Variants can be URLs, text or images. When you upload files, each variant is one image and both together must stay within the size limit.
 - If the two variants are mostly the same text, the report warns that the difference is mostly wording. If the gap is no larger than what the same text scores against itself, do not read it as a real preference.
 

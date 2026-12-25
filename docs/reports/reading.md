@@ -55,3 +55,11 @@ Open **Methodology & sample** to see:
 ## Notes under the numbers
 
 The report adds validity notes where they apply, for example that the panel does not react to wording like real people do, that one model builds the panel and writes the report, or that the personas saw page text only. They are listed in [Limits of Synthetic Research](/limits.md).
+
+## Check before publishing
+
+If an automated check sees something that could cause offence or harm, the report opens with a warning naming the words or the picture detail. It does not change the scores. It can miss things and can be wrong, so no warning is not a clearance.
+
+## What a site visit found
+
+For a study that visits several pages, Presay first looks through a handful of pages and then visits the ones that show a price, returns terms and a way to get in touch. The **Method** tab of the report links the page where each was seen. **Not checked** means no page of the relevant kind was read; it does not mean the site lacks it.

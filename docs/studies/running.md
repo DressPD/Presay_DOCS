@@ -2,7 +2,7 @@
 
 ## Running a study
 
-Choose **Run study** on **New study**. A study of 20 to 30 personas usually takes about a minute. Larger ones show an estimate on the form, such as "About 4 min". The study keeps running if you close the page, and a progress bar shows where it is.
+Choose **Run study** on **New study**. A study of 20 to 30 personas usually takes about a minute. Larger ones show an estimate on the form, such as "About 4 min". The study keeps running if you close the page. While it runs, the page shows the current step (visiting the site, choosing who reads, reading and scoring, writing the report), what is being read, the audience and, for a site visit, its goal and the pages seen.
 
 Each run uses one study from your weekly and daily [allowance](/account/limits.md). The form shows how many you have left, and blocks the run with an explanation if you are at the limit.
 
