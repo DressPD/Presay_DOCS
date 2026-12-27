@@ -18,7 +18,6 @@ For each metric the report shows:
 - the **95% bootstrap interval** (the lighter band)
 - the share who rated 4 or 5
 - an interpretation: **Strong**, **Moderate** or **Needs improvement**
-- how it compares with your own studies: **Above your average**, **Typical for you** or **Below your average**, based on your last completed studies
 
 The bootstrap interval resamples the simulated personas to show how far the mean moves across them. It is **not** a margin of error for a real population.
 
